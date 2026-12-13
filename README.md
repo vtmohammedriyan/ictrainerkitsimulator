@@ -4,7 +4,7 @@
 An interactive, browser-based Digital Electronics laboratory simulator designed to help students understand and practice digital logic circuits.
 
 ### 🚀 Live Demo
-https://ictrainerkitsimulator.vercel.app
+https://ictrainerkitsimulator.vercel.app/
 
 ### Features
 
@@ -29,7 +29,7 @@ https://ictrainerkitsimulator.vercel.app
 
 Visit the simulator:
 
-https://ictrainerkitsimulator.vercel.app
+https://ictrainerkitsimulator.vercel.app/
 
 ### Feedback
 
